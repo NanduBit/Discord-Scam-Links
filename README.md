@@ -3,8 +3,9 @@
 ___
 | File | Description | Raw Link |
 | :--- | :--- | :--- |
-| [`domains.txt`](./domains.txt) | Malicious trailing slashes, often used in scam links. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.txt` |
-| [`domains.json`](./domains.json) | Malicious terms commmonly used for scams. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.json` |
+| [`domains.txt`](./domains.txt) | Malicious sites in txt format. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.txt` |
+| [`domains.json`](./domains.json) | Malicious sites in json format. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.json` |
+| [`official-domains.txt`](./official-domains.txt) | Legit Official Domains. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/official-domains.json` |
 ## Usage Example:
 
 <details>
@@ -59,6 +60,7 @@ print(result)  # True or False
 - [Phishing Domain API](https://api.hyperphish.com/gimme-domains)
 - [pish.sinking.yachts](https://phish.sinking.yachts/docs#/v2/all_domains_v2_all_get)
 - [anti-fish](https://anti-fish.bitflow.dev)
+- [Discord Phishing URLs](https://github.com/Dogino/Discord-Phishing-URLs)
 
 Huge thanks to these repositories and API's that allow us to maintain such a huge list of domains.
 ___
