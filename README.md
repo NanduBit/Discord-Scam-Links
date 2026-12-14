@@ -62,4 +62,6 @@ print(result)  # True or False
 
 Huge thanks to these repositories and API's that allow us to maintain such a huge list of domains.
 ___
-<center>Curated with ❤️ by <a href="https://nandu.is-a.dev">Nandu</a></center>
+<p align="center">
+  Curated with ❤️ by <a href="https://nandu.is-a.dev">Nandu</a>
+</p>
