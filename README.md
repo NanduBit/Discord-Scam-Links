@@ -1,15 +1,13 @@
-# Outdated but still large
-# Just An Simple Repo Fetching Scam Links Every One Hour.
-
-### Json file domains.json
-### Txt file domain-list.txt
-
-# Powered By Nicholaischunk 
-
-[MAIN REPO](https://github.com/nikolaischunk/discord-phishing-links)
+# Discord Scam links
+### A collection of phishing and malicious links that focuses on Discord scams.
+___
+| File | Description |
+| :--- | :--- |
+| [`domains.txt`](./domains.txt) | Malicious trailing slashes, often used in scam links. |
+| [`domains.json`](./domains.json) | Malicious terms commmonly used for scams. |
 
 ## Credits:
-
+- [discord-phishing-links](https://github.com/nikolaischunk/discord-phishing-links)
 - [discord-scam-links](https://github.com/BuildBot42/discord-scam-links)
 - [SteamNitroPhishingLinks](https://github.com/0x4Hydro/SteamNitroPhishingLinks)
 - [scam-links](https://github.com/DevSpen/scam-links)
@@ -19,3 +17,5 @@
 - [anti-fish](https://anti-fish.bitflow.dev)
 
 Huge thanks to these repositories and API's that allow us to maintain such a huge list of domains.
+___
+<center>Curated with ❤️ by <a href="https://nandu.is-a.dev">Nandu</a></center>
