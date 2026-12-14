@@ -1,10 +1,54 @@
 # Discord Scam links
 ### A collection of phishing and malicious links that focuses on Discord scams.
 ___
-| File | Description |
-| :--- | :--- |
-| [`domains.txt`](./domains.txt) | Malicious trailing slashes, often used in scam links. |
-| [`domains.json`](./domains.json) | Malicious terms commmonly used for scams. |
+| File | Description | Raw Link |
+| :--- | :--- | :--- |
+| [`domains.txt`](./domains.txt) | Malicious trailing slashes, often used in scam links. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.txt` |
+| [`domains.json`](./domains.json) | Malicious terms commmonly used for scams. | `https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.json` |
+## Usage Example:
+
+<details>
+<summary>JavaScript</summary>
+
+```js
+async function isBlocked(domain) {
+  const response = await fetch(
+    'https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.json'
+  );
+
+  const data = await response.json();
+
+  return data.domains.some(
+    d => d.toLowerCase() === domain.toLowerCase()
+  );
+}
+
+const result = await isBlocked('1000-rewards.xyz');
+console.log(result); // true or false
+```
+
+</details>
+
+<details>
+<summary>Python</summary>
+
+```py
+import requests
+
+def is_blocked(domain):
+    url = "https://raw.githubusercontent.com/NanduBit/Discord-Scam-Links/main/domains.json"
+
+    response = requests.get(url)
+    data = response.json()
+
+    return any(d.lower() == domain.lower() for d in data["domains"])
+
+
+result = is_blocked("1000-rewards.xyz")
+print(result)  # True or False
+```
+
+</details>
 
 ## Credits:
 - [discord-phishing-links](https://github.com/nikolaischunk/discord-phishing-links)
